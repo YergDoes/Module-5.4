@@ -1,6 +1,6 @@
 
         body { 
-    background-image: url(images/d8af0d432eebda634921924c52aa78de.jpg);
+    background-image: url("images/d8af0d432eebda634921924c52aa78de.jpg");
     background-repeat: no-repeat;
     background-position: top;
     background-size: 100%;
@@ -36,4 +36,5 @@ p {
 span{ 
     color: goldenrod;
 }
+
 
