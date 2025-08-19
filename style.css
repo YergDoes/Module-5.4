@@ -1,0 +1,39 @@
+
+        body { 
+    background-image: url(images/d8af0d432eebda634921924c52aa78de.jpg);
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: 100%;
+}
+h1 {
+    Color: white;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 10x;
+    padding-right: 15px;
+    padding-left: 15px;
+    border: 2px dotted; 
+    border-top: dotted;
+    border-left: dotted;
+    border-right: dotted;
+    border-bottom: dotted;
+    border-color: blue;
+    width: 250px;
+    margin-bottom: 20px;
+    background-color: black;
+    
+}
+p {
+    text-align: justify;
+    font-style: italic;
+    color: white;
+    padding: 20px;
+    border-top: dotted;
+    border-left: dotted;
+    border-right: dotted;
+    border-bottom: dotted;
+    width: 500px;
+}
+span{ 
+    color: goldenrod;
+}
+
